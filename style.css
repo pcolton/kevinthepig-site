@@ -51,7 +51,7 @@ img, video { display: block; max-width: 100%; }
 .serif { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; }
 
 /* Header / footer */
-.site-header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 20px; max-width: 1040px; margin: 0 auto; }
+.site-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; padding: 18px 20px; max-width: 1040px; margin: 0 auto; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-size: 24px; }
 .brand:hover { color: inherit; }
 .brand img { width: 34px; height: 34px; border-radius: 9px; box-shadow: 0 2px 6px var(--shadow); }
@@ -102,6 +102,15 @@ img, video { display: block; max-width: 100%; }
 .hero .lede { font-size: 20px; color: var(--soft); max-width: 24em; margin: 20px 0 0; text-wrap: balance; }
 .hero-pic { transform: rotate(2.5deg); }
 .hero-pic img { background: #9AC9D7; }
+.release-note {
+  margin: 24px auto 0; max-width: 27em; padding: 15px 20px 17px;
+  background: #FFEBA8; color: var(--print-ink); transform: rotate(-1deg);
+  box-shadow: 0 10px 18px -8px var(--shadow);
+}
+.release-note p { margin: 0; line-height: 1.45; text-wrap: pretty; }
+.release-note span { display: inline-block; }
+.release-note .hand { color: #962D4B; font-size: clamp(26px, 3.25vw, 33px); line-height: 1.1; margin-bottom: 6px; }
+.release-note + .get { margin-top: 16px; }
 .theme-link { display: inline-block; margin: 10px 0 0 10px; font-weight: 600; }
 @media (max-width: 860px) {
   .hero { grid-template-columns: minmax(0, 1fr); text-align: center; gap: 36px; }
@@ -225,10 +234,12 @@ h2.serif { font-size: clamp(40px, 6vw, 60px); line-height: 1; margin: 0 0 12px; 
   padding: clamp(28px, 6vw, 60px); box-shadow: 0 1px 2px rgba(0,0,0,.12), 0 20px 44px var(--shadow);
 }
 .doc .tape { top: -15px; }
-.doc .label { font-family: "Caveat", cursive; font-weight: 700; font-size: 26px; color: #D14D6B; margin: 0; transform: rotate(-2deg); display: inline-block; }
+.doc .label { font-family: "Caveat", cursive; font-weight: 700; font-size: clamp(21px, 6.7vw, 26px); color: #AD3554; margin: 0; transform: rotate(-2deg); display: inline-block; }
 .doc h1 { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; font-size: clamp(46px, 9vw, 72px); line-height: 1; margin: 4px 0 20px; }
-.doc h2 { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; font-size: 32px; line-height: 1.1; margin: 40px 0 8px; }
-.doc a { color: #B23A58; }
+.doc h2 { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; font-size: 32px; line-height: 1.1; margin: 40px 0 8px; text-wrap: balance; }
+.doc a { color: #A22E4B; overflow-wrap: anywhere; }
+.doc .callout a { color: #912849; }
+.doc h2[id] { scroll-margin-top: 1em; }
 .doc ul { padding-left: 1.2em; }
 .doc li { margin: 6px 0; }
 .doc dl { display: grid; grid-template-columns: max-content 1fr; gap: 10px 20px; margin: 16px 0; }
